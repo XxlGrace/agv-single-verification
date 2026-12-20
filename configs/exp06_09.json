@@ -1,0 +1,52 @@
+{
+  "protocol": "DRS-DQN single-AGV verification experiments 6-9",
+  "frozen_at": "2026-12-20",
+  "upstream": {
+    "repo": "https://github.com/2047789253/DRS-DQN",
+    "commit": "cb07284a5989e0aca40668a485a1ded41098844d"
+  },
+  "setting": {
+    "layout": "Layout-2",
+    "obstacle_mode": "bottleneck_blockage",
+    "config_key": "drs_dqn_decoupled",
+    "potential_mode": "dynamic_dstar_decoupled",
+    "use_per": true,
+    "omega": 2.0,
+    "gamma": 0.95,
+    "lr_initial": 0.0003,
+    "lr_schedule": {"0.60": 0.0001, "0.85": 0.00003},
+    "batch_size": 128,
+    "buffer_capacity": 50000,
+    "target_sync_updates": 250,
+    "num_envs": 16,
+    "updates_per_step_after_1000_transitions": 2,
+    "budget_steps": 240000,
+    "expected_num_updates": 29876,
+    "train_seeds_main": [2023, 2024, 2025],
+    "repeat_seed": 2023,
+    "val_seeds": [22023, 22042],
+    "test_seeds": [12023, 12122],
+    "n_tasks": 50,
+    "subgoals_per_episode": 150,
+    "max_subgoal_steps": 128,
+    "blockage_resample_interval": 20,
+    "reward_subgoal": 10.0,
+    "reward_step": -0.1,
+    "reward_illegal": -10.0,
+    "eps_schedule": {"0-0.30": "1.0 -> 0.01 linear", "0.30-0.80": 0.01, "0.80-1.0": 0.0},
+    "model_selection": "highest validation (TCR, ESR, smaller Len); ties prefer later checkpoint; step 0 recorded only"
+  },
+  "runs": {
+    "s2023_main": {"train_seed": 2023, "source": "exp05_existing", "in_main_mean": true},
+    "s2024_main": {"train_seed": 2024, "source": "trained_new", "in_main_mean": true},
+    "s2025_main": {"train_seed": 2025, "source": "trained_new", "in_main_mean": true},
+    "s2023_repeat1": {"train_seed": 2023, "source": "trained_new", "in_main_mean": false}
+  },
+  "author_expected": {
+    "2023": {"tcr": 49.4067, "esr": 20.0, "len": 70.9840, "num_updates": 29876},
+    "2024": {"tcr": 49.6867, "esr": 24.0, "len": 69.3508, "num_updates": 29876},
+    "2025": {"tcr": 57.0800, "esr": 26.0, "len": 69.0308, "num_updates": 29876}
+  },
+  "failure_taxonomy_fine": ["S", "F1", "F2", "F3", "F4", "F5", "U"],
+  "failure_taxonomy_author": ["success", "patrol_collision", "blockage_collision", "static_violation", "timeout"]
+}

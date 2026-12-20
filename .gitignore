@@ -1,0 +1,23 @@
+# secrets and local configs
+.env*
+*.pem
+*.key
+# weights and large media/traces (kept on server under $RUNS)
+*.pt
+*.pth
+*.ckpt
+*.mp4
+*.jsonl.gz
+*.log
+# python caches
+__pycache__/
+*.pyc
+.pytest_cache/
+# runtime side-effect directories created by importing run_bottleneck_suite
+my_experiments/results_bottleneck/
+my_experiments/checkpoints_bottleneck/
+my_experiments/results_debug/
+my_experiments/checkpoints_debug/
+# raw run directories if ever copied here
+agv-runs/
+.DS_Store

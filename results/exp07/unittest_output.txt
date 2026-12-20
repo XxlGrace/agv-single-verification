@@ -1,0 +1,25 @@
+test_success_sequence_labels (test_classification.TestTraceLabels) ... ok
+test_timeout_label (test_classification.TestTraceLabels) ... ok
+test_blockage_vertex_collision (test_env_boundaries.TestIllegalModes) ... ok
+test_edge_swap (test_env_boundaries.TestIllegalModes) ... ok
+test_legal_move_contrast (test_env_boundaries.TestIllegalModes) ... ok
+test_out_of_bounds (test_env_boundaries.TestIllegalModes) ... ok
+test_patrol_vertex_collision (test_env_boundaries.TestIllegalModes) ... ok
+test_static_violations (test_env_boundaries.TestIllegalModes) ... ok
+test_passability_table (test_env_boundaries.TestPassabilityRules) ... ok
+test_observation_channels (test_env_boundaries.TestResetAndObservation) ... ok
+test_same_seed_reset_identical (test_env_boundaries.TestResetAndObservation) ... ok
+test_resample_excludes_positions_on_step20 (test_env_boundaries.TestStep128AndResample) ... ok
+test_resample_slots_respect_exclude (test_env_boundaries.TestStep128AndResample) ... ok
+test_step128_arrival (test_env_boundaries.TestStep128AndResample) ... ok
+test_step128_illegal_takes_precedence (test_env_boundaries.TestStep128AndResample) ... ok
+test_step128_not_arrived_timeout (test_env_boundaries.TestStep128AndResample) ... ok
+test_ordinary_step_waits_for_max_steps (test_env_boundaries.TestTaskStateMachine) ... ok
+test_three_arrivals_and_completion (test_env_boundaries.TestTaskStateMachine) ... ok
+test_fixed_action_sequences (test_env_boundaries.TestTraceRecorderConsistency) ... ok
+test_greedy_action_sequences (test_env_boundaries.TestTraceRecorderConsistency) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.035s
+
+OK

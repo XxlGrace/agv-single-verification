@@ -1,0 +1,143 @@
+{
+  "collected_at": "2026-12-20T15:30:20+08:00",
+  "upstream": {
+    "repo": "https://github.com/2047789253/DRS-DQN",
+    "commit": "cb07284a5989e0aca40668a485a1ded41098844d",
+    "branch": "main",
+    "commit_date": "2026-12-16"
+  },
+  "note": "Paths are logical/relative. The local server working copy was ~/Work/xxl/DRS-DQN (untracked my_experiments/); experiment 5 artifacts are protected read-only under $RUNS/s2023_main. Training-time source version is not independently attested beyond matching hashes with the current pinned commit; git commit was recorded before Exp 5 and core file hashes are unchanged.",
+  "source_files": [
+    {
+      "path": "experiments/env.py",
+      "sha256": "f3b0eee79bc5ce74878dffe44280eb8ec833da99d3c96721e873d450fb1d56f5",
+      "copied_to_repo": "my_experiments/env.py",
+      "differs_from_upstream": "none"
+    },
+    {
+      "path": "experiments/layouts.py",
+      "sha256": "3b07cebe20ca6adb3e18750a016300e5dff13998d14359abbdc50a1ff456849b",
+      "copied_to_repo": "my_experiments/layouts.py",
+      "differs_from_upstream": "none"
+    },
+    {
+      "path": "experiments/agent.py",
+      "sha256": "6373a1c950c601f41fbc56e33df00151a86466c12083ac8f31ee252b2a99508f",
+      "copied_to_repo": "my_experiments/agent.py",
+      "differs_from_upstream": "none"
+    },
+    {
+      "path": "experiments/search_planners.py",
+      "sha256": "d462f52436c6be7f00852f50c0df957dc0d0387ed95166a1c86541e26d5d19fe",
+      "copied_to_repo": "my_experiments/search_planners.py",
+      "differs_from_upstream": "none"
+    },
+    {
+      "path": "experiments/run_bottleneck_suite.py",
+      "sha256": "f403bd5f53d86d61c5aec029b05d67ddb927ead2699ae4af36136c299d2a1093",
+      "copied_to_repo": "my_experiments/run_bottleneck_suite.py",
+      "differs_from_upstream": "none"
+    },
+    {
+      "path": "experiments/test_dstar_potential.py",
+      "sha256": "b78410bbd20a9484d2befeb93c59dd2df2493b53bf685c0330884b5b86211273",
+      "copied_to_repo": "my_experiments/test_dstar_potential.py",
+      "differs_from_upstream": "none"
+    },
+    {
+      "path": "experiments/generate_apin_extras.py",
+      "sha256": "9493e1f373663825c25e13ac05aa9916892691d65e094d1c3d85b79e20db25f7",
+      "copied_to_repo": "my_experiments/generate_apin_extras.py",
+      "differs_from_upstream": "none"
+    }
+  ],
+  "source_files_identical_in_local_exp5_dir": true,
+  "author_json": [
+    {
+      "path": "experiments/results_bottleneck/BN240k_Layout-2_drs_dqn_decoupled_s2023.json",
+      "source": "author repository at pinned commit (read remotely/read-only, not local training output)",
+      "sha256": "201e8ad96f0a779b82950fbb4c7f8c041644481a4ef1de909bee091fe90fc6bc"
+    },
+    {
+      "path": "experiments/results_bottleneck/BN240k_Layout-2_drs_dqn_decoupled_s2024.json",
+      "source": "author repository at pinned commit (read remotely/read-only, not local training output)",
+      "sha256": "b6c62a4d76c75ed0570294959a33e27cfd0fa4eed66463fe2205ae328570f0be"
+    },
+    {
+      "path": "experiments/results_bottleneck/BN240k_Layout-2_drs_dqn_decoupled_s2025.json",
+      "source": "author repository at pinned commit (read remotely/read-only, not local training output)",
+      "sha256": "75fea85d17529b180bc50d821f58d16a9b75101adfe54a87f60cff0598705110"
+    }
+  ],
+  "local_exp5_artifacts": {
+    "s2023_main": {
+      "result_json": {
+        "logical_path": "$RUNS/s2023_main/results/BN240k_Layout-2_drs_dqn_decoupled_s2023.json",
+        "sha256": "88833d96ce1a38a48110ea4e00e610c830297b60d9eb46d8a7fd97c20aaeca33",
+        "size": 6437,
+        "mtime": "2026-12-19T01:15:26+08:00"
+      },
+      "checkpoint": {
+        "logical_path": "$RUNS/s2023_main/checkpoints/BN240k_Layout-2_drs_dqn_decoupled_s2023.pt",
+        "sha256": "1baa342effb8deeed0cffa968919c66f041c08fdd94a2ca8fc0d452701f4ecff",
+        "size": 822083,
+        "mtime": "2026-12-19T01:15:18+08:00"
+      },
+      "train_log": {
+        "logical_path": "$RUNS/s2023_main/logs/stdout.log",
+        "note": "copied from my_experiments/train_2023.log; mtime 2026-12-19T01:15:26+08:00"
+      },
+      "source": "experiment 5 first run (this local server), copied read-only; original files remain untouched",
+      "training_command": "python -u run_bottleneck_suite.py --stage train --configs drs_dqn_decoupled --seeds 2023 (run from DRS-DQN/my_experiments on 2026-12-19)",
+      "training_time_iso": "2026-12-19T01:09~01:15 +08:00 (from log mtimes)"
+    }
+  },
+  "environment": {
+    "python_version": "3.10.22 (conda-forge)",
+    "torch": "2.9.1+cu128",
+    "torch_version_cuda": "12.8",
+    "cudnn_version": 91002,
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "matplotlib": "3.10.9",
+    "pillow": "12.3.0",
+    "reportlab": "5.1.0",
+    "gpu": "NVIDIA GeForce RTX 4090 (24564 MiB)",
+    "driver": "555.42.06",
+    "cuda_available": true,
+    "cudnn_deterministic": false,
+    "cudnn_benchmark": false,
+    "cuda_matmul_allow_tf32": false,
+    "cudnn_allow_tf32": true,
+    "float32_matmul_precision": "highest",
+    "PYTHONNOUSERSITE": "1",
+    "note": "Driver 555.42.06 supports CUDA 12.x runtime via minor-version compatibility; PyTorch wheel is cu128 (torch.version.cuda=12.8). A newer PyPI torch 2.14.1 requiring CUDA 13 failed to import and was replaced by torch 2.9.1+cu128.",
+    "imported_modules": "env.py / agent.py / search_planners.py / run_bottleneck_suite.py from repo my_experiments/ or identical DRS-DQN/my_experiments/; versions from envs/drs_dqn"
+  },
+  "training_runs": [
+    "s2023_main",
+    "s2024_main",
+    "s2025_main",
+    "s2023_repeat1"
+  ],
+  "author_expected_values": {
+    "2023": {
+      "tcr": 49.4067,
+      "esr": 20.0,
+      "len": 70.984,
+      "num_updates": 29876
+    },
+    "2024": {
+      "tcr": 49.6867,
+      "esr": 24.0,
+      "len": 69.3508,
+      "num_updates": 29876
+    },
+    "2025": {
+      "tcr": 57.08,
+      "esr": 26.0,
+      "len": 69.0308,
+      "num_updates": 29876
+    }
+  }
+}

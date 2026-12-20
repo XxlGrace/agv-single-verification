@@ -1,0 +1,8 @@
+[PASS] Test 1: Obstacle add/remove across all 5 layouts (max_diff == 0.0)
+[PASS] Test 2: Unreachable -> obstacle removed -> recoverable (subgoal/aisle/start)
+[PASS] Test 3: Load & subgoal switching (Pickup / Delivery / Return)
+[PASS] Test 4: Terminal step (d_t=1 and collision termination)
+[PASS] Test 5: Out-of-order replay consistency (600 real transitions x 5 permutations, max_err < 1e-6, D* queries=564, repairs=517, cache_entries=564)
+[PASS] Test 6: Static-A* exact equivalence vs BFS (138 queries)
+[PASS] Test 7: Pickup (9,3)->(15,12) & Delivery (15,12)->(9,3) start-exit regressions + no-pollution check
+ALL VERIFICATION TESTS PASSED!

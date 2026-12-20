@@ -226,7 +226,7 @@ cd ~/Work/xxl/agv-single-verification
 python -m unittest discover -s tests -v
 ```
 
-测试覆盖与实测结果（18/18 通过，详见 `results/exp07/unittest_output.txt`；原始 7 项上游测试另存 `results/exp07/upstream_test_output.txt`，7/7 通过）：
+测试覆盖与实测结果（20/20 通过，含 18 项边界/记录器测试与 2 项轨迹标签测试，详见 `results/exp07/unittest_output.txt`；原始 7 项上游测试另存 `results/exp07/upstream_test_output.txt`，7/7 通过）：
 
 | # | 测试 | 初始条件/动作 | 期望 | 实测 |
 |---:|---|---|---|---|
@@ -237,7 +237,7 @@ python -m unittest discover -s tests -v
 | 5 | `TestStep128AndResample` 5 个用例 | 第 128 步合法到达/合法未到达/非法；第 20 步重采样排除集合；直接重采样排除槽 | 到达优先按到达（+10, subgoal_steps 清零）；未到达超时（−0.1, subgoal_steps=128）；非法优先（−10）；exclude 含旧位置、目标、候选下一位置、新巡逻位置；连通性保持 | 通过 |
 | 6 | `TestTraceRecorderConsistency` 2 个用例 | 3 个 seed 固定随机动作序列 + 2 个 seed 贪心动作序列，最长 250 步 | 开启/关闭记录器的 obs、reward、done、pos、stage、task_idx、loaded、subgoal、subgoals_done、subgoal_steps、episode_steps、obs_tuple 逐字段一致；记录字段与前后帧连续 | 通过（首处分歧逻辑：失败时打印 seed 与 t 及字段） |
 
-**【运行观察】** 全部 18 项通过，未出现记录器导致的首次不一致。
+**【运行观察】** 全部 20 项通过，未出现记录器导致的首次不一致。
 
 ---
 

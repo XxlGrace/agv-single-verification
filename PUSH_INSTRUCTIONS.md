@@ -9,7 +9,7 @@
 原始阻塞说明（留档）：
 
 ```text
-服务器仓库路径：/home/lab2439/Work/xxl/agv-single-verification
+服务器仓库路径：~/Work/xxl/agv-single-verification
 分支：main
 ```
 
@@ -48,9 +48,9 @@ git ls-remote origin refs/heads/main
 tar czf /tmp/agv-single-verification.tar.gz -C ~/Work/xxl agv-single-verification
 ```
 
-（服务器 `$RUNS=/home/lab2439/Work/xxl/agv-runs` 下的大文件：权重 `*.pt`、原始 JSON、日志、完整轨迹 `*.jsonl.gz` 与 media 不在 Git 仓库中，按权限保留在服务器。）
+（服务器 `$RUNS=~/Work/xxl/agv-runs` 下的大文件：权重 `*.pt`、原始 JSON、日志、完整轨迹 `*.jsonl.gz` 与 media 不在 Git 仓库中，按权限保留在服务器。）
 
 ## 脱敏检查
 
 - `.gitignore` 已排除 `.env*`、`*.pt`/`*.pth`/`*.ckpt`、`*.mp4`、`*.jsonl.gz`、`*.log` 与运行时目录。
-- 提交前可执行：`git grep -nE "/home/lab2439|token|password|secret" -- . ':!UPSTREAM_LICENSE'` 核对无私有路径/凭据；`results/exp06/runs_index.json` 已用 `$RUNS`/`$UPSTREAM` 逻辑路径替代服务器绝对路径。
+- 提交前可执行：`git grep -nE "~|token|password|secret" -- . ':!UPSTREAM_LICENSE'` 核对无私有路径/凭据；`results/exp06/runs_index.json` 已用 `$RUNS`/`$UPSTREAM` 逻辑路径替代服务器绝对路径。

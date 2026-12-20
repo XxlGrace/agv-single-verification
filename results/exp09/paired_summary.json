@@ -1,0 +1,1036 @@
+{
+  "n_test_scenarios": 100,
+  "models": [
+    "s2023_main",
+    "s2024_main",
+    "s2025_main"
+  ],
+  "distribution_of_number_of_models_failing": {
+    "0": 3,
+    "1": 22,
+    "2": 32,
+    "3": 43
+  },
+  "all_three_failed_count": 43,
+  "all_three_failed_same_stage_count": 11,
+  "all_three_failed_same_fine_reason_count": 18,
+  "all_three_failed_details": [
+    {
+      "test_seed": 12023,
+      "same_stage": false,
+      "same_fine_reason": false,
+      "stages": {
+        "s2023_main": "Delivery",
+        "s2024_main": "Return",
+        "s2025_main": "Return"
+      },
+      "fine_reasons": {
+        "s2023_main": "F3",
+        "s2024_main": "F5",
+        "s2025_main": "F5"
+      },
+      "failed_task_idx": {
+        "s2023_main": 24,
+        "s2024_main": 7,
+        "s2025_main": 2
+      }
+    },
+    {
+      "test_seed": 12027,
+      "same_stage": false,
+      "same_fine_reason": false,
+      "stages": {
+        "s2023_main": "Delivery",
+        "s2024_main": "Return",
+        "s2025_main": "Return"
+      },
+      "fine_reasons": {
+        "s2023_main": "F3",
+        "s2024_main": "F5",
+        "s2025_main": "F3"
+      },
+      "failed_task_idx": {
+        "s2023_main": 42,
+        "s2024_main": 1,
+        "s2025_main": 3
+      }
+    },
+    {
+      "test_seed": 12031,
+      "same_stage": false,
+      "same_fine_reason": false,
+      "stages": {
+        "s2023_main": "Return",
+        "s2024_main": "Return",
+        "s2025_main": "Delivery"
+      },
+      "fine_reasons": {
+        "s2023_main": "F5",
+        "s2024_main": "F3",
+        "s2025_main": "F3"
+      },
+      "failed_task_idx": {
+        "s2023_main": 8,
+        "s2024_main": 21,
+        "s2025_main": 9
+      }
+    },
+    {
+      "test_seed": 12039,
+      "same_stage": true,
+      "same_fine_reason": false,
+      "stages": {
+        "s2023_main": "Return",
+        "s2024_main": "Return",
+        "s2025_main": "Return"
+      },
+      "fine_reasons": {
+        "s2023_main": "F5",
+        "s2024_main": "F3",
+        "s2025_main": "F3"
+      },
+      "failed_task_idx": {
+        "s2023_main": 39,
+        "s2024_main": 0,
+        "s2025_main": 10
+      }
+    },
+    {
+      "test_seed": 12040,
+      "same_stage": false,
+      "same_fine_reason": true,
+      "stages": {
+        "s2023_main": "Delivery",
+        "s2024_main": "Delivery",
+        "s2025_main": "Return"
+      },
+      "fine_reasons": {
+        "s2023_main": "F3",
+        "s2024_main": "F3",
+        "s2025_main": "F3"
+      },
+      "failed_task_idx": {
+        "s2023_main": 8,
+        "s2024_main": 2,
+        "s2025_main": 5
+      }
+    },
+    {
+      "test_seed": 12041,
+      "same_stage": false,
+      "same_fine_reason": false,
+      "stages": {
+        "s2023_main": "Delivery",
+        "s2024_main": "Return",
+        "s2025_main": "Return"
+      },
+      "fine_reasons": {
+        "s2023_main": "F2",
+        "s2024_main": "F5",
+        "s2025_main": "F5"
+      },
+      "failed_task_idx": {
+        "s2023_main": 38,
+        "s2024_main": 39,
+        "s2025_main": 11
+      }
+    },
+    {
+      "test_seed": 12042,
+      "same_stage": false,
+      "same_fine_reason": true,
+      "stages": {
+        "s2023_main": "Return",
+        "s2024_main": "Return",
+        "s2025_main": "Delivery"
+      },
+      "fine_reasons": {
+        "s2023_main": "F5",
+        "s2024_main": "F5",
+        "s2025_main": "F5"
+      },
+      "failed_task_idx": {
+        "s2023_main": 16,
+        "s2024_main": 14,
+        "s2025_main": 16
+      }
+    },
+    {
+      "test_seed": 12044,
+      "same_stage": false,
+      "same_fine_reason": false,
+      "stages": {
+        "s2023_main": "Return",
+        "s2024_main": "Delivery",
+        "s2025_main": "Return"
+      },
+      "fine_reasons": {
+        "s2023_main": "F5",
+        "s2024_main": "F3",
+        "s2025_main": "F5"
+      },
+      "failed_task_idx": {
+        "s2023_main": 39,
+        "s2024_main": 8,
+        "s2025_main": 15
+      }
+    },
+    {
+      "test_seed": 12046,
+      "same_stage": false,
+      "same_fine_reason": true,
+      "stages": {
+        "s2023_main": "Return",
+        "s2024_main": "Delivery",
+        "s2025_main": "Return"
+      },
+      "fine_reasons": {
+        "s2023_main": "F3",
+        "s2024_main": "F3",
+        "s2025_main": "F3"
+      },
+      "failed_task_idx": {
+        "s2023_main": 12,
+        "s2024_main": 12,
+        "s2025_main": 8
+      }
+    },
+    {
+      "test_seed": 12048,
+      "same_stage": false,
+      "same_fine_reason": false,
+      "stages": {
+        "s2023_main": "Return",
+        "s2024_main": "Delivery",
+        "s2025_main": "Return"
+      },
+      "fine_reasons": {
+        "s2023_main": "F5",
+        "s2024_main": "F3",
+        "s2025_main": "F3"
+      },
+      "failed_task_idx": {
+        "s2023_main": 7,
+        "s2024_main": 46,
+        "s2025_main": 0
+      }
+    },
+    {
+      "test_seed": 12052,
+      "same_stage": false,
+      "same_fine_reason": true,
+      "stages": {
+        "s2023_main": "Delivery",
+        "s2024_main": "Delivery",
+        "s2025_main": "Return"
+      },
+      "fine_reasons": {
+        "s2023_main": "F3",
+        "s2024_main": "F3",
+        "s2025_main": "F3"
+      },
+      "failed_task_idx": {
+        "s2023_main": 21,
+        "s2024_main": 0,
+        "s2025_main": 22
+      }
+    },
+    {
+      "test_seed": 12053,
+      "same_stage": false,
+      "same_fine_reason": false,
+      "stages": {
+        "s2023_main": "Return",
+        "s2024_main": "Delivery",
+        "s2025_main": "Return"
+      },
+      "fine_reasons": {
+        "s2023_main": "F5",
+        "s2024_main": "F3",
+        "s2025_main": "F5"
+      },
+      "failed_task_idx": {
+        "s2023_main": 15,
+        "s2024_main": 2,
+        "s2025_main": 0
+      }
+    },
+    {
+      "test_seed": 12057,
+      "same_stage": false,
+      "same_fine_reason": true,
+      "stages": {
+        "s2023_main": "Delivery",
+        "s2024_main": "Delivery",
+        "s2025_main": "Return"
+      },
+      "fine_reasons": {
+        "s2023_main": "F3",
+        "s2024_main": "F3",
+        "s2025_main": "F3"
+      },
+      "failed_task_idx": {
+        "s2023_main": 38,
+        "s2024_main": 27,
+        "s2025_main": 15
+      }
+    },
+    {
+      "test_seed": 12058,
+      "same_stage": false,
+      "same_fine_reason": false,
+      "stages": {
+        "s2023_main": "Delivery",
+        "s2024_main": "Delivery",
+        "s2025_main": "Return"
+      },
+      "fine_reasons": {
+        "s2023_main": "F3",
+        "s2024_main": "F3",
+        "s2025_main": "F5"
+      },
+      "failed_task_idx": {
+        "s2023_main": 2,
+        "s2024_main": 3,
+        "s2025_main": 7
+      }
+    },
+    {
+      "test_seed": 12061,
+      "same_stage": false,
+      "same_fine_reason": false,
+      "stages": {
+        "s2023_main": "Return",
+        "s2024_main": "Delivery",
+        "s2025_main": "Return"
+      },
+      "fine_reasons": {
+        "s2023_main": "F3",
+        "s2024_main": "F3",
+        "s2025_main": "F5"
+      },
+      "failed_task_idx": {
+        "s2023_main": 17,
+        "s2024_main": 35,
+        "s2025_main": 8
+      }
+    },
+    {
+      "test_seed": 12063,
+      "same_stage": false,
+      "same_fine_reason": false,
+      "stages": {
+        "s2023_main": "Return",
+        "s2024_main": "Return",
+        "s2025_main": "Pickup"
+      },
+      "fine_reasons": {
+        "s2023_main": "F5",
+        "s2024_main": "F5",
+        "s2025_main": "F3"
+      },
+      "failed_task_idx": {
+        "s2023_main": 40,
+        "s2024_main": 20,
+        "s2025_main": 17
+      }
+    },
+    {
+      "test_seed": 12069,
+      "same_stage": false,
+      "same_fine_reason": false,
+      "stages": {
+        "s2023_main": "Delivery",
+        "s2024_main": "Return",
+        "s2025_main": "Return"
+      },
+      "fine_reasons": {
+        "s2023_main": "F3",
+        "s2024_main": "F3",
+        "s2025_main": "F5"
+      },
+      "failed_task_idx": {
+        "s2023_main": 14,
+        "s2024_main": 10,
+        "s2025_main": 8
+      }
+    },
+    {
+      "test_seed": 12073,
+      "same_stage": true,
+      "same_fine_reason": true,
+      "stages": {
+        "s2023_main": "Return",
+        "s2024_main": "Return",
+        "s2025_main": "Return"
+      },
+      "fine_reasons": {
+        "s2023_main": "F5",
+        "s2024_main": "F5",
+        "s2025_main": "F5"
+      },
+      "failed_task_idx": {
+        "s2023_main": 49,
+        "s2024_main": 48,
+        "s2025_main": 12
+      }
+    },
+    {
+      "test_seed": 12075,
+      "same_stage": true,
+      "same_fine_reason": true,
+      "stages": {
+        "s2023_main": "Return",
+        "s2024_main": "Return",
+        "s2025_main": "Return"
+      },
+      "fine_reasons": {
+        "s2023_main": "F3",
+        "s2024_main": "F3",
+        "s2025_main": "F3"
+      },
+      "failed_task_idx": {
+        "s2023_main": 23,
+        "s2024_main": 2,
+        "s2025_main": 12
+      }
+    },
+    {
+      "test_seed": 12077,
+      "same_stage": true,
+      "same_fine_reason": true,
+      "stages": {
+        "s2023_main": "Return",
+        "s2024_main": "Return",
+        "s2025_main": "Return"
+      },
+      "fine_reasons": {
+        "s2023_main": "F5",
+        "s2024_main": "F5",
+        "s2025_main": "F5"
+      },
+      "failed_task_idx": {
+        "s2023_main": 4,
+        "s2024_main": 4,
+        "s2025_main": 25
+      }
+    },
+    {
+      "test_seed": 12079,
+      "same_stage": false,
+      "same_fine_reason": false,
+      "stages": {
+        "s2023_main": "Delivery",
+        "s2024_main": "Delivery",
+        "s2025_main": "Return"
+      },
+      "fine_reasons": {
+        "s2023_main": "F3",
+        "s2024_main": "F3",
+        "s2025_main": "F5"
+      },
+      "failed_task_idx": {
+        "s2023_main": 48,
+        "s2024_main": 10,
+        "s2025_main": 21
+      }
+    },
+    {
+      "test_seed": 12080,
+      "same_stage": true,
+      "same_fine_reason": true,
+      "stages": {
+        "s2023_main": "Return",
+        "s2024_main": "Return",
+        "s2025_main": "Return"
+      },
+      "fine_reasons": {
+        "s2023_main": "F5",
+        "s2024_main": "F5",
+        "s2025_main": "F5"
+      },
+      "failed_task_idx": {
+        "s2023_main": 24,
+        "s2024_main": 42,
+        "s2025_main": 24
+      }
+    },
+    {
+      "test_seed": 12083,
+      "same_stage": false,
+      "same_fine_reason": false,
+      "stages": {
+        "s2023_main": "Return",
+        "s2024_main": "Return",
+        "s2025_main": "Delivery"
+      },
+      "fine_reasons": {
+        "s2023_main": "F5",
+        "s2024_main": "F5",
+        "s2025_main": "F2"
+      },
+      "failed_task_idx": {
+        "s2023_main": 5,
+        "s2024_main": 5,
+        "s2025_main": 1
+      }
+    },
+    {
+      "test_seed": 12084,
+      "same_stage": false,
+      "same_fine_reason": false,
+      "stages": {
+        "s2023_main": "Return",
+        "s2024_main": "Delivery",
+        "s2025_main": "Return"
+      },
+      "fine_reasons": {
+        "s2023_main": "F3",
+        "s2024_main": "F3",
+        "s2025_main": "F5"
+      },
+      "failed_task_idx": {
+        "s2023_main": 2,
+        "s2024_main": 4,
+        "s2025_main": 6
+      }
+    },
+    {
+      "test_seed": 12085,
+      "same_stage": false,
+      "same_fine_reason": false,
+      "stages": {
+        "s2023_main": "Return",
+        "s2024_main": "Delivery",
+        "s2025_main": "Return"
+      },
+      "fine_reasons": {
+        "s2023_main": "F5",
+        "s2024_main": "F3",
+        "s2025_main": "F5"
+      },
+      "failed_task_idx": {
+        "s2023_main": 3,
+        "s2024_main": 16,
+        "s2025_main": 3
+      }
+    },
+    {
+      "test_seed": 12089,
+      "same_stage": true,
+      "same_fine_reason": true,
+      "stages": {
+        "s2023_main": "Return",
+        "s2024_main": "Return",
+        "s2025_main": "Return"
+      },
+      "fine_reasons": {
+        "s2023_main": "F5",
+        "s2024_main": "F5",
+        "s2025_main": "F5"
+      },
+      "failed_task_idx": {
+        "s2023_main": 9,
+        "s2024_main": 36,
+        "s2025_main": 3
+      }
+    },
+    {
+      "test_seed": 12091,
+      "same_stage": true,
+      "same_fine_reason": true,
+      "stages": {
+        "s2023_main": "Return",
+        "s2024_main": "Return",
+        "s2025_main": "Return"
+      },
+      "fine_reasons": {
+        "s2023_main": "F5",
+        "s2024_main": "F5",
+        "s2025_main": "F5"
+      },
+      "failed_task_idx": {
+        "s2023_main": 0,
+        "s2024_main": 0,
+        "s2025_main": 29
+      }
+    },
+    {
+      "test_seed": 12094,
+      "same_stage": false,
+      "same_fine_reason": false,
+      "stages": {
+        "s2023_main": "Return",
+        "s2024_main": "Return",
+        "s2025_main": "Delivery"
+      },
+      "fine_reasons": {
+        "s2023_main": "F5",
+        "s2024_main": "F3",
+        "s2025_main": "F3"
+      },
+      "failed_task_idx": {
+        "s2023_main": 27,
+        "s2024_main": 6,
+        "s2025_main": 6
+      }
+    },
+    {
+      "test_seed": 12096,
+      "same_stage": false,
+      "same_fine_reason": true,
+      "stages": {
+        "s2023_main": "Return",
+        "s2024_main": "Delivery",
+        "s2025_main": "Return"
+      },
+      "fine_reasons": {
+        "s2023_main": "F3",
+        "s2024_main": "F3",
+        "s2025_main": "F3"
+      },
+      "failed_task_idx": {
+        "s2023_main": 1,
+        "s2024_main": 13,
+        "s2025_main": 11
+      }
+    },
+    {
+      "test_seed": 12097,
+      "same_stage": false,
+      "same_fine_reason": false,
+      "stages": {
+        "s2023_main": "Delivery",
+        "s2024_main": "Return",
+        "s2025_main": "Return"
+      },
+      "fine_reasons": {
+        "s2023_main": "F3",
+        "s2024_main": "F5",
+        "s2025_main": "F5"
+      },
+      "failed_task_idx": {
+        "s2023_main": 21,
+        "s2024_main": 2,
+        "s2025_main": 2
+      }
+    },
+    {
+      "test_seed": 12099,
+      "same_stage": false,
+      "same_fine_reason": false,
+      "stages": {
+        "s2023_main": "Delivery",
+        "s2024_main": "Delivery",
+        "s2025_main": "Return"
+      },
+      "fine_reasons": {
+        "s2023_main": "F3",
+        "s2024_main": "F3",
+        "s2025_main": "F5"
+      },
+      "failed_task_idx": {
+        "s2023_main": 4,
+        "s2024_main": 33,
+        "s2025_main": 3
+      }
+    },
+    {
+      "test_seed": 12102,
+      "same_stage": false,
+      "same_fine_reason": false,
+      "stages": {
+        "s2023_main": "Delivery",
+        "s2024_main": "Return",
+        "s2025_main": "Delivery"
+      },
+      "fine_reasons": {
+        "s2023_main": "F3",
+        "s2024_main": "F3",
+        "s2025_main": "F2"
+      },
+      "failed_task_idx": {
+        "s2023_main": 1,
+        "s2024_main": 11,
+        "s2025_main": 1
+      }
+    },
+    {
+      "test_seed": 12104,
+      "same_stage": false,
+      "same_fine_reason": false,
+      "stages": {
+        "s2023_main": "Delivery",
+        "s2024_main": "Delivery",
+        "s2025_main": "Return"
+      },
+      "fine_reasons": {
+        "s2023_main": "F3",
+        "s2024_main": "F5",
+        "s2025_main": "F5"
+      },
+      "failed_task_idx": {
+        "s2023_main": 26,
+        "s2024_main": 1,
+        "s2025_main": 12
+      }
+    },
+    {
+      "test_seed": 12105,
+      "same_stage": false,
+      "same_fine_reason": false,
+      "stages": {
+        "s2023_main": "Delivery",
+        "s2024_main": "Return",
+        "s2025_main": "Return"
+      },
+      "fine_reasons": {
+        "s2023_main": "F3",
+        "s2024_main": "F5",
+        "s2025_main": "F3"
+      },
+      "failed_task_idx": {
+        "s2023_main": 18,
+        "s2024_main": 4,
+        "s2025_main": 8
+      }
+    },
+    {
+      "test_seed": 12106,
+      "same_stage": false,
+      "same_fine_reason": false,
+      "stages": {
+        "s2023_main": "Delivery",
+        "s2024_main": "Return",
+        "s2025_main": "Return"
+      },
+      "fine_reasons": {
+        "s2023_main": "F3",
+        "s2024_main": "F3",
+        "s2025_main": "F5"
+      },
+      "failed_task_idx": {
+        "s2023_main": 8,
+        "s2024_main": 32,
+        "s2025_main": 0
+      }
+    },
+    {
+      "test_seed": 12108,
+      "same_stage": true,
+      "same_fine_reason": true,
+      "stages": {
+        "s2023_main": "Return",
+        "s2024_main": "Return",
+        "s2025_main": "Return"
+      },
+      "fine_reasons": {
+        "s2023_main": "F5",
+        "s2024_main": "F5",
+        "s2025_main": "F5"
+      },
+      "failed_task_idx": {
+        "s2023_main": 37,
+        "s2024_main": 25,
+        "s2025_main": 4
+      }
+    },
+    {
+      "test_seed": 12109,
+      "same_stage": false,
+      "same_fine_reason": true,
+      "stages": {
+        "s2023_main": "Return",
+        "s2024_main": "Delivery",
+        "s2025_main": "Delivery"
+      },
+      "fine_reasons": {
+        "s2023_main": "F5",
+        "s2024_main": "F5",
+        "s2025_main": "F5"
+      },
+      "failed_task_idx": {
+        "s2023_main": 18,
+        "s2024_main": 5,
+        "s2025_main": 5
+      }
+    },
+    {
+      "test_seed": 12110,
+      "same_stage": true,
+      "same_fine_reason": true,
+      "stages": {
+        "s2023_main": "Return",
+        "s2024_main": "Return",
+        "s2025_main": "Return"
+      },
+      "fine_reasons": {
+        "s2023_main": "F5",
+        "s2024_main": "F5",
+        "s2025_main": "F5"
+      },
+      "failed_task_idx": {
+        "s2023_main": 26,
+        "s2024_main": 47,
+        "s2025_main": 2
+      }
+    },
+    {
+      "test_seed": 12114,
+      "same_stage": false,
+      "same_fine_reason": false,
+      "stages": {
+        "s2023_main": "Return",
+        "s2024_main": "Return",
+        "s2025_main": "Delivery"
+      },
+      "fine_reasons": {
+        "s2023_main": "F3",
+        "s2024_main": "F5",
+        "s2025_main": "F3"
+      },
+      "failed_task_idx": {
+        "s2023_main": 17,
+        "s2024_main": 17,
+        "s2025_main": 0
+      }
+    },
+    {
+      "test_seed": 12115,
+      "same_stage": true,
+      "same_fine_reason": true,
+      "stages": {
+        "s2023_main": "Return",
+        "s2024_main": "Return",
+        "s2025_main": "Return"
+      },
+      "fine_reasons": {
+        "s2023_main": "F5",
+        "s2024_main": "F5",
+        "s2025_main": "F5"
+      },
+      "failed_task_idx": {
+        "s2023_main": 8,
+        "s2024_main": 6,
+        "s2025_main": 1
+      }
+    },
+    {
+      "test_seed": 12118,
+      "same_stage": false,
+      "same_fine_reason": true,
+      "stages": {
+        "s2023_main": "Return",
+        "s2024_main": "Delivery",
+        "s2025_main": "Delivery"
+      },
+      "fine_reasons": {
+        "s2023_main": "F3",
+        "s2024_main": "F3",
+        "s2025_main": "F3"
+      },
+      "failed_task_idx": {
+        "s2023_main": 18,
+        "s2024_main": 21,
+        "s2025_main": 0
+      }
+    },
+    {
+      "test_seed": 12119,
+      "same_stage": false,
+      "same_fine_reason": false,
+      "stages": {
+        "s2023_main": "Delivery",
+        "s2024_main": "Return",
+        "s2025_main": "Delivery"
+      },
+      "fine_reasons": {
+        "s2023_main": "F3",
+        "s2024_main": "F3",
+        "s2025_main": "F2"
+      },
+      "failed_task_idx": {
+        "s2023_main": 15,
+        "s2024_main": 32,
+        "s2025_main": 2
+      }
+    },
+    {
+      "test_seed": 12122,
+      "same_stage": true,
+      "same_fine_reason": true,
+      "stages": {
+        "s2023_main": "Delivery",
+        "s2024_main": "Delivery",
+        "s2025_main": "Delivery"
+      },
+      "fine_reasons": {
+        "s2023_main": "F3",
+        "s2024_main": "F3",
+        "s2025_main": "F3"
+      },
+      "failed_task_idx": {
+        "s2023_main": 29,
+        "s2024_main": 9,
+        "s2025_main": 33
+      }
+    }
+  ],
+  "only_one_model_failed_count": 22,
+  "only_one_model_failed_details": [
+    {
+      "test_seed": 12024,
+      "model": "s2025_main",
+      "stage": "Return",
+      "fine_reason": "F5",
+      "task_idx": 8
+    },
+    {
+      "test_seed": 12025,
+      "model": "s2025_main",
+      "stage": "Return",
+      "fine_reason": "F5",
+      "task_idx": 34
+    },
+    {
+      "test_seed": 12028,
+      "model": "s2025_main",
+      "stage": "Return",
+      "fine_reason": "F5",
+      "task_idx": 4
+    },
+    {
+      "test_seed": 12032,
+      "model": "s2025_main",
+      "stage": "Return",
+      "fine_reason": "F5",
+      "task_idx": 11
+    },
+    {
+      "test_seed": 12034,
+      "model": "s2025_main",
+      "stage": "Delivery",
+      "fine_reason": "F5",
+      "task_idx": 3
+    },
+    {
+      "test_seed": 12036,
+      "model": "s2025_main",
+      "stage": "Delivery",
+      "fine_reason": "F2",
+      "task_idx": 14
+    },
+    {
+      "test_seed": 12037,
+      "model": "s2025_main",
+      "stage": "Return",
+      "fine_reason": "F5",
+      "task_idx": 5
+    },
+    {
+      "test_seed": 12038,
+      "model": "s2023_main",
+      "stage": "Delivery",
+      "fine_reason": "F2",
+      "task_idx": 5
+    },
+    {
+      "test_seed": 12045,
+      "model": "s2023_main",
+      "stage": "Return",
+      "fine_reason": "F5",
+      "task_idx": 40
+    },
+    {
+      "test_seed": 12054,
+      "model": "s2025_main",
+      "stage": "Return",
+      "fine_reason": "F5",
+      "task_idx": 6
+    },
+    {
+      "test_seed": 12059,
+      "model": "s2025_main",
+      "stage": "Return",
+      "fine_reason": "F5",
+      "task_idx": 32
+    },
+    {
+      "test_seed": 12060,
+      "model": "s2025_main",
+      "stage": "Return",
+      "fine_reason": "F5",
+      "task_idx": 1
+    },
+    {
+      "test_seed": 12062,
+      "model": "s2025_main",
+      "stage": "Return",
+      "fine_reason": "F5",
+      "task_idx": 11
+    },
+    {
+      "test_seed": 12066,
+      "model": "s2025_main",
+      "stage": "Return",
+      "fine_reason": "F5",
+      "task_idx": 32
+    },
+    {
+      "test_seed": 12070,
+      "model": "s2025_main",
+      "stage": "Delivery",
+      "fine_reason": "F2",
+      "task_idx": 0
+    },
+    {
+      "test_seed": 12078,
+      "model": "s2025_main",
+      "stage": "Delivery",
+      "fine_reason": "F5",
+      "task_idx": 13
+    },
+    {
+      "test_seed": 12087,
+      "model": "s2025_main",
+      "stage": "Return",
+      "fine_reason": "F5",
+      "task_idx": 10
+    },
+    {
+      "test_seed": 12090,
+      "model": "s2025_main",
+      "stage": "Return",
+      "fine_reason": "F5",
+      "task_idx": 10
+    },
+    {
+      "test_seed": 12095,
+      "model": "s2025_main",
+      "stage": "Return",
+      "fine_reason": "F5",
+      "task_idx": 4
+    },
+    {
+      "test_seed": 12101,
+      "model": "s2025_main",
+      "stage": "Return",
+      "fine_reason": "F5",
+      "task_idx": 7
+    },
+    {
+      "test_seed": 12116,
+      "model": "s2025_main",
+      "stage": "Delivery",
+      "fine_reason": "F5",
+      "task_idx": 1
+    },
+    {
+      "test_seed": 12121,
+      "model": "s2025_main",
+      "stage": "Pickup",
+      "fine_reason": "F3",
+      "task_idx": 8
+    }
+  ]
+}

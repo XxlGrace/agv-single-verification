@@ -1,0 +1,17 @@
+run_id,window_type,episode_outcome,episodes_in_group,episodes_with_window,episodes_with_window_pct,n_windows,total_duration_steps
+s2023_main,ABAB6,success,45,45,100.0,1241,16781
+s2023_main,ABAB6,failure,55,52,94.545455,679,9678
+s2023_main,STAG20,success,45,45,100.0,1152,32978
+s2023_main,STAG20,failure,55,53,96.363636,603,18612
+s2024_main,ABAB6,success,35,35,100.0,1201,16532
+s2024_main,ABAB6,failure,65,61,93.846154,854,12325
+s2024_main,STAG20,success,35,35,100.0,972,29058
+s2024_main,STAG20,failure,65,61,93.846154,670,21889
+s2025_main,ABAB6,success,5,5,100.0,226,3105
+s2025_main,ABAB6,failure,95,89,93.684211,1052,15567
+s2025_main,STAG20,success,5,5,100.0,158,5268
+s2025_main,STAG20,failure,95,87,91.578947,664,24414
+ALL,ABAB6,success,85,85,100.0,2668,36418
+ALL,ABAB6,failure,215,202,93.953488,2585,37570
+ALL,STAG20,success,85,85,100.0,2282,67304
+ALL,STAG20,failure,215,201,93.488372,1937,64915

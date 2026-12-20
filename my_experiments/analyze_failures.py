@@ -535,8 +535,11 @@ def main():
     for rid in all_ids:
         for wt in ("ABAB6", "STAG20"):
             for outcome_name, flag in (("success", True), ("failure", False)):
-                wins = [w for w in loop_rows_sorted if w["run_id"] == rid and w["window_type"] == wt and w["episode_success"] == flag]
-                eps = {w["test_seed"] for w in wins}
+                if rid == "ALL":
+                    wins = [w for w in loop_rows_sorted if w["window_type"] == wt and w["episode_success"] == flag]
+                else:
+                    wins = [w for w in loop_rows_sorted if w["run_id"] == rid and w["window_type"] == wt and w["episode_success"] == flag]
+                eps = {(w["run_id"], w["test_seed"]) for w in wins}
                 n_eps_group = sum(1 for e in ep_rows_sorted if (rid == "ALL" or e["run_id"] == rid) and e["success"] == flag)
                 ls_rows.append({
                     "run_id": rid, "window_type": wt, "episode_outcome": outcome_name,
@@ -734,6 +737,7 @@ def make_figures(fig_dir, out_dir, run_ids, ep_rows, counts_fine, counts_author,
         bottom += vals
     axes[0].set_xticks(x); axes[0].set_xticklabels(order_ids, rotation=20)
     axes[0].set_ylabel("Episodes"); axes[0].set_title("Fine failure taxonomy (n=100 per model, 300 combined)")
+    axes[0].set_ylim(0, 430)
     axes[0].legend(fontsize=6.5, loc="upper right", ncol=1)
     author_present = [a for a in AUTHOR_REASONS if any(counts_author[rid].get(a, 0) > 0 for rid in order_ids)]
     author_colors = {"success": "#2ca02c", "patrol_collision": "#d62728", "blockage_collision": "#ff7f0e",
@@ -745,6 +749,7 @@ def make_figures(fig_dir, out_dir, run_ids, ep_rows, counts_fine, counts_author,
         bottom += vals
     axes[1].set_xticks(x); axes[1].set_xticklabels(order_ids, rotation=20)
     axes[1].set_title("Author taxonomy (generate_apin_extras.py)"); axes[1].set_ylabel("Episodes")
+    axes[1].set_ylim(0, 430)
     axes[1].legend(fontsize=7, loc="upper right")
     fig.tight_layout()
     savefig(fig, fig_dir, "fig_failure_types")

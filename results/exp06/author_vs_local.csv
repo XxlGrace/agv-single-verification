@@ -1,0 +1,4 @@
+train_seed,local_run_id,local_tcr_pct,author_tcr_pct,delta_tcr_pp,local_esr_pct,author_esr_pct,delta_esr_pp,local_len,author_len,delta_len,local_n_success,author_n_success,local_num_updates,author_num_updates,local_wall_s,author_file
+2023,s2023_main,65.766667,49.406667,16.36,45.0,20.0,25.0,68.487111,70.984,-2.496889,45,20,29876,29876,345.73,experiments/results_bottleneck/BN240k_Layout-2_drs_dqn_decoupled_s2023.json
+2024,s2024_main,57.806667,49.686667,8.12,35.0,24.0,11.0,69.435429,69.350833,0.084595,35,24,29876,29876,697.2,experiments/results_bottleneck/BN240k_Layout-2_drs_dqn_decoupled_s2024.json
+2025,s2025_main,24.246667,57.08,-32.833333,5.0,26.0,-21.0,73.372,69.030769,4.341231,5,26,29876,29876,693.09,experiments/results_bottleneck/BN240k_Layout-2_drs_dqn_decoupled_s2025.json

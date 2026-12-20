@@ -1,0 +1,134 @@
+{
+  "note": "Sanitized run index. Server-local absolute paths removed; $RUNS maps to the server run root.",
+  "author_json_dir": "$UPSTREAM/experiments/results_bottleneck (author repository at pinned commit)",
+  "runs": [
+    {
+      "run_id": "s2023_main",
+      "train_seed": 2023,
+      "config_key": "drs_dqn_decoupled",
+      "source": "exp05_existing",
+      "status": "completed",
+      "exit_code": 0,
+      "started_at": null,
+      "ended_at": null,
+      "wall_s_meta_incl_eval": null,
+      "train_wall_s_from_json": 345.73,
+      "result_json": "$RUNS/s2023_main/results/BN240k_Layout-2_drs_dqn_decoupled_s2023.json",
+      "checkpoint": "$RUNS/s2023_main/checkpoints/BN240k_Layout-2_drs_dqn_decoupled_s2023.pt",
+      "train_log": "$RUNS/s2023_main/logs/stdout.log",
+      "result_sha256": "88833d96ce1a38a48110ea4e00e610c830297b60d9eb46d8a7fd97c20aaeca33",
+      "checkpoint_sha256": "1baa342effb8deeed0cffa968919c66f041c08fdd94a2ca8fc0d452701f4ecff",
+      "budget_steps": 240000,
+      "num_updates": 29876,
+      "test_summary": {
+        "tcr": 65.76666666666667,
+        "esr": 45.0,
+        "len": 68.4871111111111
+      },
+      "checks": {
+        "json_exists": true,
+        "ckpt_exists": true,
+        "hash_match_source": true
+      }
+    },
+    {
+      "run_id": "s2024_main",
+      "train_seed": 2024,
+      "config_key": "drs_dqn_decoupled",
+      "source": "trained_new",
+      "status": "completed",
+      "exit_code": 0,
+      "started_at": "2026-12-20T15:32:24+08:00",
+      "ended_at": "2026-12-20T15:44:14+08:00",
+      "wall_s_meta_incl_eval": 710.3,
+      "train_wall_s_from_json": 697.2,
+      "result_json": "$RUNS/s2024_main/results/BN240k_Layout-2_drs_dqn_decoupled_s2024.json",
+      "checkpoint": "$RUNS/s2024_main/checkpoints/BN240k_Layout-2_drs_dqn_decoupled_s2024.pt",
+      "train_log": "$RUNS/s2024_main/logs/stdout.log",
+      "result_sha256": "d7925e9c9a0dc499592929fce4f08e44b436433a0f75282f6bd57a84df0fddc6",
+      "checkpoint_sha256": "76e42a0cf187fdc8940dbadc757dd634335974a47a051f81915a44f2f2d4efc6",
+      "budget_steps": 240000,
+      "num_updates": 29876,
+      "test_summary": {
+        "tcr": 57.80666666666667,
+        "esr": 35.0,
+        "len": 69.43542857142857
+      },
+      "checks": {
+        "json_exists": true,
+        "ckpt_exists": true,
+        "seed_matches": true,
+        "config_matches": true,
+        "budget_240000": true,
+        "num_updates_positive": true,
+        "episode_arrays_100": true
+      }
+    },
+    {
+      "run_id": "s2025_main",
+      "train_seed": 2025,
+      "config_key": "drs_dqn_decoupled",
+      "source": "trained_new",
+      "status": "completed",
+      "exit_code": 0,
+      "started_at": "2026-12-20T15:44:16+08:00",
+      "ended_at": "2026-12-20T15:56:00+08:00",
+      "wall_s_meta_incl_eval": 703.25,
+      "train_wall_s_from_json": 693.09,
+      "result_json": "$RUNS/s2025_main/results/BN240k_Layout-2_drs_dqn_decoupled_s2025.json",
+      "checkpoint": "$RUNS/s2025_main/checkpoints/BN240k_Layout-2_drs_dqn_decoupled_s2025.pt",
+      "train_log": "$RUNS/s2025_main/logs/stdout.log",
+      "result_sha256": "e67c8b5e27f6e79de8d8181cf96f0e428d27468178c1b4f98cbf43a180c92274",
+      "checkpoint_sha256": "8c1703f10c9c28d55e39a52aa5de157ce0298c48531eb6e43dd750eb8613c0f1",
+      "budget_steps": 240000,
+      "num_updates": 29876,
+      "test_summary": {
+        "tcr": 24.24666666666666,
+        "esr": 5.0,
+        "len": 73.37199999999999
+      },
+      "checks": {
+        "json_exists": true,
+        "ckpt_exists": true,
+        "seed_matches": true,
+        "config_matches": true,
+        "budget_240000": true,
+        "num_updates_positive": true,
+        "episode_arrays_100": true
+      }
+    },
+    {
+      "run_id": "s2023_repeat1",
+      "train_seed": 2023,
+      "config_key": "drs_dqn_decoupled",
+      "source": "trained_new",
+      "status": "completed",
+      "exit_code": 0,
+      "started_at": "2026-12-20T15:56:01+08:00",
+      "ended_at": "2026-12-20T16:07:44+08:00",
+      "wall_s_meta_incl_eval": 702.09,
+      "train_wall_s_from_json": 691.81,
+      "result_json": "$RUNS/s2023_repeat1/results/BN240k_Layout-2_drs_dqn_decoupled_s2023.json",
+      "checkpoint": "$RUNS/s2023_repeat1/checkpoints/BN240k_Layout-2_drs_dqn_decoupled_s2023.pt",
+      "train_log": "$RUNS/s2023_repeat1/logs/stdout.log",
+      "result_sha256": "15deb1f6563f881fab5c078ec31e08dc230dc78e37b3f7a944b545d216e847ae",
+      "checkpoint_sha256": "05e016ee9894c7ee41eda9b01a83951ff7a5d3d3b5a58b74475f230cebbb7e10",
+      "budget_steps": 240000,
+      "num_updates": 29876,
+      "test_summary": {
+        "tcr": 31.480000000000004,
+        "esr": 5.0,
+        "len": 69.28799999999998
+      },
+      "checks": {
+        "json_exists": true,
+        "ckpt_exists": true,
+        "seed_matches": true,
+        "config_matches": true,
+        "budget_240000": true,
+        "num_updates_positive": true,
+        "episode_arrays_100": true
+      }
+    }
+  ]
+}

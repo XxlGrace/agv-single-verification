@@ -1,0 +1,6 @@
+row_type,seed,run_id,tcr_pct,esr_pct,len_mean,len_valid_seeds,n_success,n_episodes,num_updates,budget_steps,train_wall_s,result_sha256,all_checks_pass
+seed,2023,s2023_main,65.766667,45.0,68.487111,1,45,100,29876,240000,345.73,88833d96ce1a38a48110ea4e00e610c830297b60d9eb46d8a7fd97c20aaeca33,True
+seed,2024,s2024_main,57.806667,35.0,69.435429,1,35,100,29876,240000,697.2,d7925e9c9a0dc499592929fce4f08e44b436433a0f75282f6bd57a84df0fddc6,True
+seed,2025,s2025_main,24.246667,5.0,73.372,1,5,100,29876,240000,693.09,e67c8b5e27f6e79de8d8181cf96f0e428d27468178c1b4f98cbf43a180c92274,True
+main_mean,,MAIN_3SEEDS_MEAN,49.273333,28.333333,70.431513,3,85,300,,,,,True
+main_sd,,MAIN_3SEEDS_SD_DDOF1,22.036128,20.81666,2.590304,3,,,,,,,True

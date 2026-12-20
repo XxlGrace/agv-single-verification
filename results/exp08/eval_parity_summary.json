@@ -1,0 +1,122 @@
+{
+  "note": "A = training JSON test result, B = upstream evaluator re-evaluation, C = traced evaluator; tolerance 1e-6.",
+  "runs": {
+    "s2023_main": {
+      "n_episodes": 100,
+      "n_pass_AB": 100,
+      "n_pass_CB": 100,
+      "pass_AB": true,
+      "pass_CB": true,
+      "totals_A": {
+        "tcr": 65.76666666666667,
+        "esr": 45.0,
+        "len": 68.4871111111111
+      },
+      "totals_B": {
+        "tcr": 65.76666666666667,
+        "esr": 45.0,
+        "len": 68.4871111111111
+      },
+      "totals_C": {
+        "tcr": 65.76666666666667,
+        "esr": 45.0,
+        "len": 68.4871111111111
+      },
+      "load_info": {
+        "n_keys": 32,
+        "missing_keys": [],
+        "unexpected_keys": []
+      },
+      "traced_total_steps": 229817,
+      "max_abs_diff_AB": {
+        "ep_tcrs": 0.0,
+        "ep_esrs": 0.0,
+        "ep_lens": 0.0
+      },
+      "max_abs_diff_CB": {
+        "ep_tcrs": 0.0,
+        "ep_esrs": 0.0,
+        "ep_lens": 0.0
+      }
+    },
+    "s2024_main": {
+      "n_episodes": 100,
+      "n_pass_AB": 100,
+      "n_pass_CB": 100,
+      "pass_AB": true,
+      "pass_CB": true,
+      "totals_A": {
+        "tcr": 57.80666666666667,
+        "esr": 35.0,
+        "len": 69.43542857142857
+      },
+      "totals_B": {
+        "tcr": 57.80666666666667,
+        "esr": 35.0,
+        "len": 69.43542857142857
+      },
+      "totals_C": {
+        "tcr": 57.80666666666667,
+        "esr": 35.0,
+        "len": 69.43542857142857
+      },
+      "load_info": {
+        "n_keys": 32,
+        "missing_keys": [],
+        "unexpected_keys": []
+      },
+      "traced_total_steps": 205624,
+      "max_abs_diff_AB": {
+        "ep_tcrs": 0.0,
+        "ep_esrs": 0.0,
+        "ep_lens": 0.0
+      },
+      "max_abs_diff_CB": {
+        "ep_tcrs": 0.0,
+        "ep_esrs": 0.0,
+        "ep_lens": 0.0
+      }
+    },
+    "s2025_main": {
+      "n_episodes": 100,
+      "n_pass_AB": 100,
+      "n_pass_CB": 100,
+      "pass_AB": true,
+      "pass_CB": true,
+      "totals_A": {
+        "tcr": 24.24666666666666,
+        "esr": 5.0,
+        "len": 73.37199999999999
+      },
+      "totals_B": {
+        "tcr": 24.24666666666666,
+        "esr": 5.0,
+        "len": 73.37199999999999
+      },
+      "totals_C": {
+        "tcr": 24.24666666666666,
+        "esr": 5.0,
+        "len": 73.37199999999999
+      },
+      "load_info": {
+        "n_keys": 32,
+        "missing_keys": [],
+        "unexpected_keys": []
+      },
+      "traced_total_steps": 95034,
+      "max_abs_diff_AB": {
+        "ep_tcrs": 0.0,
+        "ep_esrs": 0.0,
+        "ep_lens": 0.0
+      },
+      "max_abs_diff_CB": {
+        "ep_tcrs": 0.0,
+        "ep_esrs": 0.0,
+        "ep_lens": 0.0
+      }
+    }
+  },
+  "csv_rows": 300,
+  "csv_pass_ab": 300,
+  "csv_pass_cb": 300
+}

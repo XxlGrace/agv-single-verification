@@ -1,0 +1,6 @@
+{
+  "normal_task": 1,
+  "success_detour": 1,
+  "illegal_termination": 1,
+  "timeout_loop": 1
+}

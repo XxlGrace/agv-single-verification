@@ -1,0 +1,50 @@
+[
+  {
+    "case_id": "case1_normal_task",
+    "train_seed": 2023,
+    "test_seed": 12024,
+    "start_t": 1,
+    "end_t": 53,
+    "files": [
+      "case1_normal_task.gif",
+      "case1_normal_task_player.html",
+      "case1_normal_task_window.json.gz"
+    ]
+  },
+  {
+    "case_id": "case2_success_detour",
+    "train_seed": 2023,
+    "test_seed": 12024,
+    "start_t": 92,
+    "end_t": 159,
+    "files": [
+      "case2_success_detour.gif",
+      "case2_success_detour_player.html",
+      "case2_success_detour_window.json.gz"
+    ]
+  },
+  {
+    "case_id": "case3_illegal_termination",
+    "train_seed": 2023,
+    "test_seed": 12023,
+    "start_t": 1667,
+    "end_t": 1692,
+    "files": [
+      "case3_illegal_termination.gif",
+      "case3_illegal_termination_player.html",
+      "case3_illegal_termination_window.json.gz"
+    ]
+  },
+  {
+    "case_id": "case4_timeout_loop",
+    "train_seed": 2023,
+    "test_seed": 12030,
+    "start_t": 561,
+    "end_t": 604,
+    "files": [
+      "case4_timeout_loop.gif",
+      "case4_timeout_loop_player.html",
+      "case4_timeout_loop_window.json.gz"
+    ]
+  }
+]

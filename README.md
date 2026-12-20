@@ -2,6 +2,7 @@
 
 DRS-DQN 单机仓储实验 6–9 的独立验证仓库：三种子复现与同机重复性、源码/状态机/边界测试、可回放评估轨迹、以及 300 个模型×场景组合的失败归因与风险分布。
 
+- GitHub 仓库：<https://github.com/XxlGrace/agv-single-verification>（public，分支 `main`）
 - 上游基线：`2047789253/DRS-DQN` @ `cb07284a5989e0aca40668a485a1ded41098844d`（逐字节复制于 `my_experiments/`，见 [UPSTREAM.md](UPSTREAM.md)）
 - 完整实验报告：[reports/EXPERIMENT_6_9_REPORT.md](reports/EXPERIMENT_6_9_REPORT.md)
 - 环境机制分析：[docs/ENVIRONMENT_ANALYSIS.md](docs/ENVIRONMENT_ANALYSIS.md)
@@ -89,4 +90,4 @@ $PY my_experiments/analyze_failures.py --traces "$RUNS/traces" --manifest "$RUNS
 ## 说明
 
 - 所有指标来自真实运行/轨迹；未修改上游算法、环境机制或奖励，未加入 LLM/LTLf/动态任务修改。
-- 远端 GitHub 仓库尚未创建/推送：服务器未安装且未登录 `gh`，可用 SSH key 映射账号 `2047789253` 与原上游仓库所有者相同、归属未确认；本地 Git 提交已完成，授权步骤见 [PUSH_INSTRUCTIONS.md](PUSH_INSTRUCTIONS.md)。
+- 远端 GitHub 仓库已创建并推送：<https://github.com/XxlGrace/agv-single-verification>（public，`main` 分支，最新提交与本地 HEAD 一致；推送记录见 [PUSH_INSTRUCTIONS.md](PUSH_INSTRUCTIONS.md)）。

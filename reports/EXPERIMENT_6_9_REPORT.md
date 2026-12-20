@@ -1,7 +1,7 @@
 # DRS-DQN 单机仓储实验 6–9：复现、可回放验证与失效归因报告
 
 - 日期：2026-12-20
-- 仓库：`agv-single-verification`（本地独立 Git 仓库；远端见 `STATUS.md` / `PUSH_INSTRUCTIONS.md`）
+- 仓库：<https://github.com/XxlGrace/agv-single-verification>（public，分支 `main`；本地独立 Git 仓库同源）
 - 实验对象：上游 `2047789253/DRS-DQN`，提交 `cb07284a5989e0aca40668a485a1ded41098844d`
 - 范围：Layout-2，`bottleneck_blockage`，`drs_dqn_decoupled`（PER 开启，ω=2.0），240000 步 / 16 并行环境 / batch 128。**未修改上游算法与环境机制，未加入 LLM、LTLf 或动态任务修改。**
 
@@ -275,7 +275,7 @@ K=⌊subgoals_done/3⌋，P(K≥k) 单调不增，k=0 为 100%，k=50 等于 ESR
 
 ## 8. 限制、异常与未完成项
 
-1. **GitHub 远端**：服务器与本地均未发现 `gh` CLI / OAuth token；服务器默认 SSH key 认证到的 GitHub 账号为 `2047789253`（与原上游仓库所有者相同，归属不明确，未擅自在其下建仓/推送）。已按任务书回退方案在独立目录完成本地 Git 提交，并在 `PUSH_INSTRUCTIONS.md` 给出授权后创建私有仓库 `agv-single-verification` 并推送的命令；`STATUS.md` 记录未推送状态与本地 SHA。**唯一需要用户授权的操作是 GitHub 建私有仓库/推送**。
+1. **GitHub 远端**：已按用户提供的 GitHub 账号 `XxlGrace`（453032541@qq.com）及“创建 public 仓库”的指示，创建并推送 public 仓库 <https://github.com/XxlGrace/agv-single-verification>（分支 `main`），推送后已核对远端 `refs/heads/main` 与本地 HEAD 一致；仓库可见性为 public（原任务书默认建议 private，以用户最新指示为准）。服务器默认 SSH key 所属账号 `2047789253` 未被使用。推送记录见 `PUSH_INSTRUCTIONS.md`。
 2. **同 seed 复跑不可复现原因未完全隔离**：已排除脚本/配置/版本不一致；GPU 确定性开关未开启且服务器为共享卡（新训练期间其他用户占 GPU 约 20GB）。未修改原配置追平论文。
 3. **共享 GPU 负载**：新训练速度慢约一半且墙钟不可比；测试集指标不受墙钟影响，但复跑轨迹差异原因仍是未解问题。
 4. **环境差异**：作者训练时使用的 PyTorch/CUDA/硬件未在仓库中记录，无法确认；本地使用 torch 2.9.1+cu128 驱动 555.42.06。

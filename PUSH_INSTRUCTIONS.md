@@ -1,6 +1,12 @@
-# 推送私有 GitHub 仓库（需要用户本人授权）
+# GitHub 仓库创建与推送记录
 
-当前仓库已经在服务器上独立初始化并完成本地提交，**尚未设置远端、未推送**：
+**已完成**：用户提供 GitHub 账号 `XxlGrace`（453032541@qq.com）并指示创建 public 仓库；已创建并推送：
+
+- 仓库：<https://github.com/XxlGrace/agv-single-verification>（public）
+- 分支：`main`
+- 远端 `refs/heads/main` 与本地推送时 HEAD `83f71406991fcdb83a44cd9c1aa4f1ceeb218355` 一致（之后文档更新提交会继续推送）
+
+原始阻塞说明（留档）：
 
 ```text
 服务器仓库路径：/home/lab2439/Work/xxl/agv-single-verification
